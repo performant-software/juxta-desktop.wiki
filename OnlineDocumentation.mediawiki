@@ -1,4 +1,4 @@
-==Juxta Online Manual==
+=Juxta Online Manual=
 
   # [WhatisJuxta What Is Juxta?]
   # [GettingStarted Getting Started]
