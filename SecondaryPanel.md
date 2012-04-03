@@ -16,13 +16,13 @@ If an image is associated with the current base text, it will display in the Ima
 
 The Notes mode shows a table of your annotations to this comparison set. For each annotation, the following columns of information are displayed:
 
-*Base Text* - The base text for the difference this note marks.
+**Base Text** - The base text for the difference this note marks.
 
-*Witness Text* - The witness text for the difference this note marks.
+**Witness Text** - The witness text for the difference this note marks.
 
-*Lemma* - The text heading that heads the list of variants.
+**Lemma** - The text heading that heads the list of variants.
 
-*Notes* - The text of the annotation itself.
+**Notes** - The text of the annotation itself.
 
 The lock button at the lower right controls the tracking of the document display. When the lock is closed, clicking on an annotation in the Secondary Panel will make the text in the Document Panel jump to the relevant location. When the lock is open, clicking on an annotation in the Secondary Panel does not change the position of the text in the Document panel. The trashcan button in the lower right deletes the selected note or notes. Double-clicking on a note in the Secondary Panel opens the Edit Note dialog.
 
