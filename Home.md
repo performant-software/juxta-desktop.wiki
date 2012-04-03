@@ -1,1 +1,1 @@
-Welcome to the juxta-desktop wiki!
+Welcome to the juxta-desktop wiki! This wiki is currently under construction. Please pardon our dust as we transfer content from the old wiki at Google Code.
