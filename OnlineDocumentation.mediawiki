@@ -1,8 +1,0 @@
-=Juxta Online Manual=
-
-  # [WhatisJuxta What Is Juxta?]
-  # [GettingStarted Getting Started]
-  # [UserInterface User Interface]
-  # [UIDialogs User Interface Dialogs]
-  # [RevisionSites Revision Site Controls]
-  # [XMLNoteTag XML Note Tag Support]
