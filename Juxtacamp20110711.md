@@ -6,7 +6,7 @@ These are notes from Day One of Juxta Camp held at Performant Software's offices
 
 ## Notes from Juxta Camp Day One (July 11, 2011)
 
-**Abigail Firey:** `[`your note taker missed the very beginning of the discussion`]` … transcription and edition
+**Abigail Firey:** [your note taker missed the very beginning of the discussion] … transcription and edition
 
 Medievalists think of an edition as something constructed from multiple witnesses etc—different from a working transcription
 
@@ -186,7 +186,7 @@ Division within the community
 
 Medievalists are an interesting body of people to consider because we have a balance of relating the physical artifact to the text . . . not unique but we push it in different ways
 
-Because so much of our evidence is … `[`note taker missed the predicate here`]`
+Because so much of our evidence is … [note taker missed the predicate here]
 
 Manuscripts are different from printed books
 
@@ -342,7 +342,7 @@ What if you want to half ignore: still be there, but not noticed by Juxta
 
 Sometimes we don’t want to compare the whole text
 
-`[`shows chart of text pieces`]`
+[shows chart of text pieces]
 
 **Abigail Firey:** yes; e.g. take out preface
 
@@ -794,7 +794,7 @@ Templates are associated in two places: 1. Tied to Juxta file; 2. Library of tem
 
 **Alex Gil:** can you edit on the fly?
 
-**Lou Foster:** menu … `[`demonstrates`]`
+**Lou Foster:** menu … [demonstrates]
 
 **Abigail Firey:** could you add a “save as” or “generate new” button to dialogue?
 
@@ -870,7 +870,7 @@ Put your file there, give access to master file to people you trust
 
 **Nick Laiacona:** I think Abigail is saying keep copies, don’t destroy anything
 
-**Abigail Firey:** `[`anecdote about a person who saved too many copies, losing version control`]`
+**Abigail Firey:** [anecdote about a person who saved too many copies, losing version control]
 
 **Alex Gil:** you don’t want Juxta to go on the web without version control
 
@@ -916,7 +916,7 @@ In github you can still trace back
 
 
 
-`[`lunch break`]`
+[lunch break]
 
 
 
@@ -954,7 +954,7 @@ When you click the edit button you can accept or reject revisions (scribal revis
 
 
 
-`[`Gregor and Ronald arrive`]`
+[Gregor and Ronald arrive]
 
 
 
@@ -1054,7 +1054,7 @@ Different levels of permission, recirculate the data
 
 Juxta does not understand chronology; it assumes that you are working with whole versions of texts that share a sequence
 
-`[`presents his project`]`
+[presents his project]
 
 I want Juxta to be able to start by matching approximate strings before it does the diff
 
@@ -1082,7 +1082,7 @@ Parts that don’t match, consider as a deletion; ignore it, you don’t need to
 
 **Abigail Firey:** Alex’s diagram of his project reminds me of plectograms used by David Birnbaum to show the order of sermons in different manuscripts
 
-`[`…`]`
+[…]
 
 **Alex Gil:** the graph could be generated with Ben Fry’s processing language if the relationships were encoded in the texts
 
@@ -1124,7 +1124,7 @@ Move on to Abigail’s presentation
 
 
 
-`[`break`]`
+[break]
 
 
 
@@ -1238,7 +1238,7 @@ We also offer translations of Latin
 
 We’re using existing CMS to do that rather than ask Drupal to become a one-stop shop.
 
-**Nick Laiacona:** `[`question about XTF and Drupal`]`
+**Nick Laiacona:** [question about XTF and Drupal]
 
 **Abigail Firey:** We’re finding neat ways to pipe between Drupal and XTF; it has involved a lot of code to bridge them
 
@@ -1406,7 +1406,7 @@ We’re doing some programming to fix it. Quick fix: separate out into separate 
 
 **Nick Laiacona:** for first version of web service, side-by-side comparison: once you’ve marshaled the texts, fire up Juxta, do your work, share the .jxt file—can post to your workspace? Display on web service?
 
-**Lou Foster:** `[`sorry, your note taker missed the question`]`
+**Lou Foster:** [sorry, your note taker missed the question]
 
 **Nick Laiacona:**  … you could get back a stable URL and do editing functions in Juxta.
 
@@ -1438,7 +1438,7 @@ We’re talking about networks, organically connected.
 
 
 
-`[`break`]`
+[break]
 
 
 
@@ -1626,7 +1626,7 @@ Thinking about how best to extend Juxta: there is the question of scholarly intu
 
 Using screenshots to show comparisons: people used to do that by quoting.
 
-**Abigail Firey:** I’m using it to discover differences: whoa, “homilies” / “homilies” `[`?`]` ! Different meaning! Different word!
+**Abigail Firey:** I’m using it to discover differences: whoa, “homilies” / “homilies” [?] ! Different meaning! Different word!
 
 I’m not doing the editorial work, I’m trying to figure out what the work will be.
 
@@ -1666,7 +1666,7 @@ There’s a group of users who want to use output as a means to intervene in the
 
 
 
-`[`break`]`
+[break]
 
 
 
