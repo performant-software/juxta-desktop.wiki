@@ -1,7 +1,7 @@
 # Juxta Desktop Wiki Home
 
 * [User Manual](wiki/UserManual)
-* [Project Roadmap](ProjectRoadmap)
-* [Bamboo Integration](BambooIntegration)
-* [Notes from Juxta development meetings](MeetingNotes)
-* [Juxta Web Service API](JuxtaWebServiceApi)
+* [Project Roadmap](wiki/ProjectRoadmap)
+* [Bamboo Integration](wiki/BambooIntegration)
+* [Notes from Juxta development meetings](wiki/MeetingNotes)
+* [Juxta Web Service API](wiki/JuxtaWebServiceApi)
