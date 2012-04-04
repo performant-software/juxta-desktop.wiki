@@ -1,6 +1,6 @@
 # Juxta Desktop Wiki Home
 
-* [User Manual](UserManual)
+* [User Manual](wiki/UserManual)
 * [Project Roadmap](ProjectRoadmap)
 * [Bamboo Integration](BambooIntegration)
 * [Notes from Juxta development meetings](MeetingNotes)
