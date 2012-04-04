@@ -6,7 +6,7 @@
 * /source POST  - returns a json array of source IDs created
 
 If json is posted to this URL, the expected format is:
-
+    
     [ 
        {name: 'name', type: 'xml|txt|url', data: 'data'}
     ]
@@ -42,6 +42,7 @@ It must contain data as detailed in the json post example above.
 * content types: application/json, text/html
 * /source/{id}/revision (GET/POST)
 
+    
     GET
     [ 
        {"name": "rev1", "sourceId": 1, "revisionIndexes": [10,34] } ,
