@@ -1,3 +1,5 @@
+#Bamboo Integration
+
     class Witness { String id; Token[] tokens; }
     
     Witness[] tokenize(String[] sources, @Null Object parameters);
