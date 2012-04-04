@@ -2,7 +2,7 @@
 
 ![Revision site buttons](http://www.juxtasoftware.org/images/wiki/revision_site_buttons.jpg "Revision site buttons")
 
-When you open an XML file that has addition and deletion spans marked (by TEI <add> and <del> tags), two additional buttons will appear near the Document Panel. At the upper right of the panel is the “Toggle revisions view” button. Clicking it once reveals the deletions and additions highlighted in gray. Deletions are marked by a strikethrough line in dark red text; additions are indicated in blue underlined text.
+When you open an XML file that has addition and deletion spans marked (by TEI &lt;add&gt; and &lt;del&gt; tags), two additional buttons will appear near the Document Panel. At the upper right of the panel is the “Toggle revisions view” button. Clicking it once reveals the deletions and additions highlighted in gray. Deletions are marked by a strikethrough line in dark red text; additions are indicated in blue underlined text.
 
 ![Revision site display](http://www.juxtasoftware.org/images/wiki/revision_site_display.jpg "Revision site display")
 
