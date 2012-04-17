@@ -1,7 +1,7 @@
 Installing Juxta Beta
 ==============
 
-Juxta 1.6.5, or Juxta Beta, combines the original, Java-based application with a new [web-service](https://github.com/performant-software/juxta-service/wiki/API-Documentation) for sharing collations. This release is meant to bridge the gap between the downloadable desktop client a new, complete online workspace called Juxta Commons, currently under development.
+Juxta 1.6.5, or Juxta Beta, combines the original, Java-based application with a new [web-service](https://github.com/performant-software/juxta-service/wiki/API-Documentation) for sharing collations. This release is meant to bridge the gap between the downloadable desktop client and a new, complete online workspace called Juxta Commons which is currently under development.
 
 To become a beta tester for Juxta 1.6.5, you must first [make an account](http://juxta.performantsoftware.com/) on our test site and then download the version of Juxta that fits your computer's operating system. Save the installer to your computer and then double-click its icon to run it. Simply follow the prompts from there and Juxta will be ready for use.
 
